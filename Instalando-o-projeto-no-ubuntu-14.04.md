@@ -1,4 +1,4 @@
-# Notas da instalação do projeto no Ubuntu 14.04
+## Notas da instalação do projeto no Ubuntu 14.04
 
 ## Comandos ...
 
